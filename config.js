@@ -14,8 +14,8 @@ window.MORE_CFG = {
   kicker: "Tovább",
   groups: [
     { title: "Kvíz", items: [
-      { title: "Kvíz előtte (A)", text: "5 kérdés, kb. 2 perc, anonim", url: "https://docs.google.com/forms/d/e/1FAIpQLSdA_WhmtWH_silFKyRwsTcys6GBXq4RU9yefdNeGZwlSjkWPQ/viewform" },
-      { title: "Kvíz utána (B)",  text: "Ugyanazok a fogalmak, más példákkal", url: "https://docs.google.com/forms/d/e/1FAIpQLSe0rGoh2qNs2tqmJYwwROSo0S2oZxC1H70JGaAvXJcSI2qj5Q/viewform" }
+      { title: "Kvíz előtte (A)", text: "5 kérdés, kb. 2 perc", url: "" },
+      { title: "Kvíz utána (B)",  text: "Ugyanazok a fogalmak, más példákkal", url: "" }
     ]},
     { title: "Tudj meg többet", items: [
       { title: "MNB oktatási füzet: Államadósság", text: "Alapfogalmak jegybanki magyarázattal", url: "https://www.mnb.hu/letoltes/mnb-oktatasi-fuzetek-2016-4szam-allamadossag-2016augusztus.pdf" },
