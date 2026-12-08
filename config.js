@@ -19,7 +19,7 @@ window.MORE_CFG = {
     ]},
     { title: "Tudj meg többet", items: [
       { title: "MNB oktatási füzet: Államadósság", text: "Alapfogalmak jegybanki magyarázattal", url: "https://www.mnb.hu/letoltes/mnb-oktatasi-fuzetek-2016-4szam-allamadossag-2016augusztus.pdf" },
-      { title: "Pénziránytű: Iránytű a pénzügyekhez", text: "Állampapír, kötvény, hitel", url: "https://penziranytu.hu/sites/default/files/tananyag/tankonyv/Iranytu_a_Penzugyekhez_2019.pdf" },
+      { title: "How money works érdekes angol nyelvű videója a témában", text: "How money works", url: "https://youtu.be/QmWyQ-BCD8E?si=i-aoSrevHVfjb5Kz" },
       { title: "Telex: miért drága a magyar kamat", text: "Magyarázó cikk", url: "https://telex.hu/gazdasag/2023/12/29/allamadossag-nagyobb-gorogorszag-kamatok" },
       { title: "ÁKK: Államadósság, finanszírozás", text: "Hivatalos adatok", url: "https://www.akk.hu/hu/statisztika/allamadossag-finanszirozas" }
     ]}
